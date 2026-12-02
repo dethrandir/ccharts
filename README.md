@@ -54,7 +54,7 @@ Written as a single-header C89 library with a flat C ABI and idiomatic bindings 
 [The iyi binding](bindings/iyi/README.md) supports all nine chart types through
 the same C ABI, with typed errors and a small JSON-to-chart CLI. Run
 `python3 bindings/iyi/scripts/dev.py test` from this checkout. It requires iyi
-0.20.1 and an explicit native build. Install from `@main`; existing release tags
+0.22.0 and an explicit native build. Install from `@main`; existing release tags
 predate this addition.
 
 ```sh

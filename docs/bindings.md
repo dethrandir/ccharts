@@ -204,7 +204,7 @@ println(pie([("A", 40.0), ("B", 60.0)], 24, 10; donut=true))
 ## 10. iyi (`github.com/dethrandir/ccharts/v3`)
 
 - **Install**: `iyi get github.com/dethrandir/ccharts/v3@main` (existing tags predate the binding).
-- **Requirement**: iyi 0.20.1 and a separate native archive build with CMake and a C compiler. No Crystal compatibility mode or runtime Python dependency.
+- **Requirement**: iyi 0.22.0 and a separate native archive build with CMake and a C compiler. No Crystal compatibility mode or runtime Python dependency.
 - **Integration**: iyi `lib` / `fun` declarations call the existing flat C ABI. All nine chart types and JSON/CSV/typed-array input paths are exposed.
 - **Memory Management**: `Chart` owns its dataset. Call `close` explicitly, preferably with `defer chart.close` inside a function. There is no GC finalizer. Rendered text is copied into iyi memory and its native allocation freed immediately.
 - **Errors**: constructors return `Chart | ChartError`; renderers return `String | ChartError`.
