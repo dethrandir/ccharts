@@ -5,7 +5,7 @@ are supported: line, candlestick, pie/donut, histogram, sparkline, bar, stacked
 bar, heatmap and box plot. Rendering stays in `ccharts.h`; iyi handles typed
 inputs, options, error values and native ownership.
 
-Requires iyi **0.20.1**, Python 3 (development helper), CMake and a C compiler.
+Requires iyi **0.22.0**, Python 3 (development helper), CMake and a C compiler.
 This binding targets 64-bit native hosts. Linux x86-64 and Windows x86-64
 passed the full iyi CI job. The macOS arm64 job is configured but still queued;
 see the validation report for the exact run and tested commit. Cross-compilation,
