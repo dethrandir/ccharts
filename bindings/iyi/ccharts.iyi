@@ -8,6 +8,7 @@
 # immediately. Chart is an owning reference type so aliases share one closed
 # state. Coordinate close/render and input mutation between concurrent tasks.
 # No runtime finalizer is assumed: use close even when rendering fails.
+@[Unsafe("binds the ccharts C library: lib Native declares its C functions and the pointer fields of its structs, which the compiler does not check")]
 module bindings/iyi/ccharts
 
 pub VERSION = "3.0.0"
